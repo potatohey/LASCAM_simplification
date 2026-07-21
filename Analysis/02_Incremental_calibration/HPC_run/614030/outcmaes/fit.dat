@@ -1,0 +1,2 @@
+% # columns="iteration, evaluation, sigma, axis ratio, bestever, best, median, worst objective function value, interquartile range, 25%tile, current best feasible f-value, elapsed wallclock time [s], further/more values", seed=311465, Fri Jun 12 03:32:10 2026, <python>{}</python>
+1 13 143.6285651562705 1.000047620181424 2769.5381881622325 2.7695381881622325e+03 2769.5381881622325 2769.5381881622325 0.0 2769.5381881622325 nan 0.1   

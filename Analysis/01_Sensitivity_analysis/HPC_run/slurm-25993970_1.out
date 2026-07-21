@@ -1,0 +1,4 @@
+/data/gpfs/projects/punim2733/Internship_new_start/01_Sensitivity_analysis/SAlib_HPC.py:116: DeprecationWarning: `salib.sample.saltelli` will be removed in SALib 1.5.1 Please use `salib.sample.sobol`
+  X = saltelli.sample(problem, N, calc_second_order=False)  # start with 1st/total order only
+Running catchment: 617058
+min/median/max: -0.9999999999983252 -0.9993813558557334 0.7730420030405644

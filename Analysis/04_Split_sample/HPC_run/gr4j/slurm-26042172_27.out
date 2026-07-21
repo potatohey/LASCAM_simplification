@@ -1,0 +1,488 @@
+/home/zizhang3/salib_env/lib64/python3.9/site-packages/cma/evolution_strategy.py:1541: UserWarning: Sampling standard deviation i=1 (and 1 others) at iteration 0 multiplied by 0.038374346431740765 to stds[1]=2.666666666666666
+  warnings.warn("Sampling standard deviation i={0}{4} at iteration {1}"
+Running catchment: ID_609022
+Calibration period: 1995-05-26 00:00:00 to 2010-12-31 00:00:00
+Validation period:  2011-01-01 00:00:00 to 2021-12-31 00:00:00
+Calibration timesteps: 5699
+Validation timesteps:  4018
+
+--- CMA-ES Run 1/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=373518, Fri Jun 12 18:54:57 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 -5.918457884656243e-01 1.0e+00 6.19e+01  5e-01  6e+01 0:02.0
+    2     16 -5.775866575856518e-01 1.3e+00 6.49e+01  6e-01  6e+01 0:02.2
+    3     24 -6.058508737984509e-01 1.5e+00 5.96e+01  5e-01  6e+01 0:02.3
+   28    224 -7.195823433545541e-01 8.4e+00 7.19e+00  5e-02  4e+00 0:05.3
+   62    496 -7.201417775099168e-01 1.8e+01 2.63e+00  2e-03  1e+00 0:09.4
+   91    728 -7.201447668255018e-01 5.8e+01 2.49e-01  1e-04  6e-02 0:12.8
+/home/zizhang3/salib_env/lib64/python3.9/site-packages/cma/evolution_strategy.py:1541: UserWarning: Sampling standard deviation i=1 (and 1 others) at iteration 0 multiplied by 0.038374346431740765 to stds[1]=2.666666666666666
+  warnings.warn("Sampling standard deviation i={0}{4} at iteration {1}"
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.201448e-01 -7.201448e-01 after 728/726 evaluations
+incumbent solution: [438.24757042, -4.1347173, 58.02245258, 1.20412003]
+std deviations: [0.06057638, 0.00169156, 0.01706773, 0.00011231]
+Run 1 best objective: -0.720145
+  -> New best found in run 1
+
+--- CMA-ES Run 2/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=425209, Fri Jun 12 18:55:12 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 -5.229692005096572e-01 1.0e+00 7.36e+01  6e-01  7e+01 0:00.1
+    2     16 3.082141219377296e-01 1.6e+00 7.15e+01  6e-01  7e+01 0:00.2
+    3     24 -2.640766061639038e-01 1.7e+00 7.24e+01  6e-01  7e+01 0:00.4
+   29    232 -7.158734696822896e-01 1.2e+01 5.60e+01  4e-01  3e+01 0:03.5
+   63    504 -7.201257877207965e-01 1.4e+01 9.40e+00  1e-02  4e+00 0:07.5
+  100    800 -7.201446679174603e-01 3.0e+01 7.04e-01  2e-04  2e-01 0:11.9
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.201447e-01 -7.201447e-01 after 800/766 evaluations
+incumbent solution: [438.2322725, -4.13441323, 58.00492816, 1.20413121]
+std deviations: [0.16048908, 0.00414952, 0.04614501, 0.00024498]
+Run 2 best objective: -0.720145
+
+--- CMA-ES Run 3/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=368080, Fri Jun 12 18:55:26 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 -4.018121644633200e-01 1.0e+00 5.75e+01  4e-01  6e+01 0:00.1
+    2     16 -3.990436886101728e-01 1.3e+00 6.05e+01  5e-01  6e+01 0:00.2
+    3     24 -4.055924176973976e-01 1.4e+00 5.17e+01  4e-01  5e+01 0:00.4
+   29    232 -7.149920400742759e-01 4.4e+00 6.37e+01  2e-01  6e+01 0:03.5
+   63    504 -7.201444497196381e-01 1.1e+01 1.90e+00  1e-03  5e-01 0:07.5
+   89    712 -7.201447428627986e-01 2.5e+01 2.12e-01  6e-05  3e-02 0:10.6
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.201447e-01 -7.201448e-01 after 712/658 evaluations
+incumbent solution: [438.14368397, -4.1387166, 58.07518267, 1.20420807]
+std deviations: [3.11869028e-02, 8.34611657e-04, 1.02392849e-02, 5.71834860e-05]
+Run 3 best objective: -0.720145
+  -> New best found in run 3
+
+--- CMA-ES Run 4/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=343518, Fri Jun 12 18:55:39 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 -4.573079043664429e-01 1.0e+00 6.59e+01  6e-01  6e+01 0:00.1
+    2     16 -6.650378834096712e-01 1.3e+00 7.11e+01  6e-01  8e+01 0:00.2
+    3     24 -5.494064693733129e-01 1.5e+00 6.29e+01  5e-01  7e+01 0:00.4
+   29    232 -7.140910743510216e-01 1.4e+01 2.54e+01  1e-01  3e+01 0:03.5
+   63    504 -7.201021304828282e-01 1.5e+01 1.32e+01  2e-02  6e+00 0:07.5
+  100    800 -7.201444732598475e-01 1.7e+01 1.04e+00  2e-04  2e-01 0:11.9
+  114    912 -7.201447776860475e-01 5.5e+01 2.76e-01  6e-05  4e-02 0:13.6
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.201448e-01 -7.201448e-01 after 912/909 evaluations
+incumbent solution: [438.17334392, -4.13713506, 58.05568726, 1.20416661]
+std deviations: [4.22115042e-02, 1.32664174e-03, 1.55961320e-02, 6.48872662e-05]
+Run 4 best objective: -0.720145
+  -> New best found in run 4
+
+--- CMA-ES Run 5/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=364816, Fri Jun 12 18:55:55 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 -6.286267168722235e-01 1.0e+00 6.36e+01  5e-01  6e+01 0:00.1
+    2     16 -6.417983488484853e-01 1.2e+00 6.45e+01  5e-01  7e+01 0:00.2
+    3     24 -6.672755198847473e-01 1.5e+00 6.49e+01  5e-01  7e+01 0:00.4
+   29    232 -7.178094656380098e-01 2.5e+00 2.00e+01  7e-02  1e+01 0:03.5
+   63    504 -7.201425252491764e-01 1.7e+01 2.65e+00  2e-03  1e+00 0:07.5
+   95    760 -7.201447733836583e-01 4.3e+01 1.20e-01  4e-05  2e-02 0:11.3
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.201448e-01 -7.201448e-01 after 760/757 evaluations
+incumbent solution: [438.18765282, -4.13696238, 58.05219199, 1.20417143]
+std deviations: [2.19419796e-02, 5.92919294e-04, 7.50816865e-03, 4.04141140e-05]
+Run 5 best objective: -0.720145
+
+--- CMA-ES Run 6/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=376373, Fri Jun 12 18:56:08 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 -2.685858047424241e-01 1.0e+00 5.74e+01  5e-01  6e+01 0:00.1
+    2     16 -3.126885892936300e-01 1.3e+00 6.24e+01  5e-01  6e+01 0:00.2
+    3     24 -3.006867288390589e-01 1.5e+00 6.44e+01  5e-01  6e+01 0:00.4
+   29    232 -6.094616141629274e-01 1.2e+01 2.27e+01  1e-01  2e+01 0:03.5
+   63    504 -6.802472017364900e-01 2.7e+01 2.84e+01  5e-02  2e+01 0:07.5
+  100    800 -7.131955199924909e-01 1.9e+01 7.60e+01  4e-02  3e+01 0:11.9
+  151   1208 -7.201437266054984e-01 1.7e+01 8.17e+00  7e-04  3e-01 0:18.0
+  176   1408 -7.201447722280587e-01 5.7e+01 1.22e+00  5e-05  4e-02 0:21.0
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.201448e-01 -7.201448e-01 after 1408/1387 evaluations
+incumbent solution: [438.15643485, -4.13720921, 58.05748371, 1.20416006]
+std deviations: [3.56762298e-02, 1.11542002e-03, 1.31040246e-02, 5.43896620e-05]
+Run 6 best objective: -0.720145
+
+--- CMA-ES Run 7/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=341569, Fri Jun 12 18:56:33 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 -6.587127977274023e-01 1.0e+00 7.10e+01  6e-01  7e+01 0:00.1
+    2     16 -6.424802831059382e-01 1.4e+00 8.10e+01  6e-01  9e+01 0:00.2
+    3     24 -6.532745631250647e-01 1.5e+00 8.38e+01  6e-01  1e+02 0:00.4
+   28    224 -7.201115177605659e-01 6.0e+00 5.80e+00  2e-02  3e+00 0:03.4
+   61    488 -7.201447258943170e-01 3.0e+01 2.22e-01  1e-04  1e-01 0:07.4
+   73    584 -7.201447703777439e-01 6.0e+01 8.98e-02  4e-05  3e-02 0:08.9
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.201448e-01 -7.201448e-01 after 584/561 evaluations
+incumbent solution: [438.22944381, -4.13635508, 58.05823089, 1.20405934]
+std deviations: [3.43788208e-02, 9.68368380e-04, 1.20365455e-02, 3.98654366e-05]
+Run 7 best objective: -0.720145
+
+--- CMA-ES Run 8/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=439572, Fri Jun 12 18:56:43 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 1.496657459393951e+00 1.0e+00 6.98e+01  6e-01  7e+01 0:00.1
+    2     16 -1.622565415178964e-01 1.4e+00 7.54e+01  6e-01  7e+01 0:00.2
+    3     24 -3.728471904234836e-01 1.3e+00 8.13e+01  6e-01  8e+01 0:00.4
+   28    224 -7.194249115623236e-01 1.1e+01 1.60e+01  1e-01  2e+01 0:03.4
+   61    488 -7.201445639610429e-01 1.3e+01 7.09e-01  5e-04  2e-01 0:07.5
+   81    648 -7.201447580448760e-01 4.6e+01 1.90e-01  7e-05  4e-02 0:09.9
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.201448e-01 -7.201448e-01 after 648/642 evaluations
+incumbent solution: [438.29452557, -4.13393804, 58.02616125, 1.20399256]
+std deviations: [4.27062017e-02, 1.22626087e-03, 1.80436666e-02, 7.28060457e-05]
+Run 8 best objective: -0.720145
+
+--- CMA-ES Run 9/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=355848, Fri Jun 12 18:56:55 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 -3.385780930465882e-01 1.0e+00 5.61e+01  5e-01  5e+01 0:00.1
+    2     16 -4.051865092432642e-01 1.2e+00 5.31e+01  5e-01  5e+01 0:00.2
+    3     24 -3.911656309115095e-01 1.4e+00 5.52e+01  5e-01  6e+01 0:00.4
+   28    224 -6.893143330684263e-01 2.2e+01 3.90e+01  2e-01  7e+01 0:03.4
+   61    488 -7.159445220415713e-01 1.4e+01 1.70e+01  5e-02  9e+00 0:07.4
+  100    800 -7.201441294875569e-01 2.8e+01 2.54e+00  7e-04  6e-01 0:12.1
+  122    976 -7.201447758363672e-01 7.0e+01 5.19e-01  1e-04  7e-02 0:14.8
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.201448e-01 -7.201448e-01 after 976/974 evaluations
+incumbent solution: [438.17332064, -4.13756503, 58.06128126, 1.20418427]
+std deviations: [0.06827472, 0.0018128, 0.01820878, 0.00011363]
+Run 9 best objective: -0.720145
+
+--- CMA-ES Run 10/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=298527, Fri Jun 12 18:57:13 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 -4.413439888543864e-01 1.0e+00 6.21e+01  5e-01  6e+01 0:00.1
+    2     16 -3.875906937555157e-01 1.3e+00 7.34e+01  6e-01  7e+01 0:00.2
+    3     24 -4.496455667875517e-01 1.7e+00 7.42e+01  6e-01  8e+01 0:00.4
+   28    224 -7.150474256092875e-01 3.4e+00 2.83e+01  2e-01  2e+01 0:03.4
+   61    488 -7.201408065875684e-01 9.9e+00 1.07e+00  1e-03  3e-01 0:07.4
+   94    752 -7.201447735478368e-01 8.6e+01 1.56e-01  7e-05  5e-02 0:11.5
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.201448e-01 -7.201448e-01 after 752/724 evaluations
+incumbent solution: [438.20887144, -4.13644504, 58.05329396, 1.20409866]
+std deviations: [4.85134043e-02, 1.44572734e-03, 1.57978309e-02, 6.63281473e-05]
+Run 10 best objective: -0.720145
+
+--- CMA-ES Run 11/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=371750, Fri Jun 12 18:57:26 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 -5.818405497906670e-01 1.0e+00 7.50e+01  6e-01  8e+01 0:00.1
+    2     16 -6.421498922547693e-01 1.4e+00 9.31e+01  6e-01  1e+02 0:00.2
+    3     24 -6.236908967576020e-01 1.9e+00 8.18e+01  5e-01  9e+01 0:00.4
+   28    224 -7.075895363471092e-01 6.6e+00 5.58e+01  2e-01  4e+01 0:03.4
+   61    488 -7.146360113260597e-01 1.5e+01 8.44e+00  8e-03  3e+00 0:07.5
+   92    736 -7.146524293167429e-01 2.0e+01 5.33e-01  2e-04  6e-02 0:11.3
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.146524e-01 -7.146524e-01 after 736/705 evaluations
+incumbent solution: [445.88174758, -3.6187169, 49.71746514, 2.26488288]
+std deviations: [0.06059557, 0.00156705, 0.01890767, 0.00020552]
+Run 11 best objective: -0.714652
+
+--- CMA-ES Run 12/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=421738, Fri Jun 12 18:57:39 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 -6.139676393640534e-01 1.0e+00 6.47e+01  6e-01  6e+01 0:00.1
+    2     16 -6.348144032998755e-01 1.3e+00 6.14e+01  6e-01  6e+01 0:00.2
+    3     24 -6.805188422227706e-01 1.6e+00 6.02e+01  6e-01  6e+01 0:00.4
+   28    224 -7.182067666653276e-01 4.9e+00 2.68e+01  2e-01  2e+01 0:03.4
+   61    488 -7.201122406857445e-01 1.6e+01 7.30e+00  7e-03  4e+00 0:07.5
+  100    800 -7.201447748270469e-01 4.8e+01 1.53e-01  5e-05  3e-02 0:12.2
+  102    816 -7.201447763163630e-01 5.3e+01 1.31e-01  4e-05  2e-02 0:12.5
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.201448e-01 -7.201448e-01 after 816/813 evaluations
+incumbent solution: [438.22068836, -4.13570363, 58.03914778, 1.20411866]
+std deviations: [2.45097210e-02, 7.72602922e-04, 8.94012911e-03, 3.86342830e-05]
+Run 12 best objective: -0.720145
+
+--- CMA-ES Run 13/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=284043, Fri Jun 12 18:57:54 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 1.703388342141149e-01 1.0e+00 6.54e+01  5e-01  7e+01 0:00.1
+    2     16 -4.610970931717817e-01 1.4e+00 6.49e+01  5e-01  6e+01 0:00.2
+    3     24 -4.646838833745469e-01 1.8e+00 7.28e+01  6e-01  7e+01 0:00.4
+   28    224 -7.158168802171309e-01 3.6e+00 2.39e+01  9e-02  1e+01 0:03.4
+   61    488 -7.201283316590150e-01 1.3e+01 5.58e+00  6e-03  2e+00 0:07.5
+   98    784 -7.201447778097950e-01 6.0e+01 1.51e-01  4e-05  2e-02 0:12.0
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.201448e-01 -7.201448e-01 after 784/783 evaluations
+incumbent solution: [438.17511128, -4.1375037, 58.0634529, 1.20415601]
+std deviations: [2.45769490e-02, 6.27000380e-04, 7.44267973e-03, 3.61729519e-05]
+Run 13 best objective: -0.720145
+  -> New best found in run 13
+
+--- CMA-ES Run 14/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=270610, Fri Jun 12 18:58:08 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 -5.367587679675643e-01 1.0e+00 7.57e+01  6e-01  7e+01 0:00.1
+    2     16 -6.567368109892486e-01 1.4e+00 8.64e+01  6e-01  9e+01 0:00.2
+    3     24 -5.702996336472124e-01 1.6e+00 8.02e+01  6e-01  8e+01 0:00.4
+   28    224 -7.055209780451708e-01 5.1e+00 4.24e+01  2e-01  3e+01 0:03.4
+   61    488 -7.199403697874400e-01 5.3e+00 1.52e+01  3e-02  3e+00 0:07.4
+  100    800 -7.201445090733505e-01 1.6e+01 1.56e+00  4e-04  3e-01 0:12.2
+  119    952 -7.201447742581902e-01 3.5e+01 3.94e-01  6e-05  4e-02 0:14.5
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.201448e-01 -7.201448e-01 after 952/952 evaluations
+incumbent solution: [438.16251946, -4.13740594, 58.05606389, 1.20419777]
+std deviations: [4.46904179e-02, 1.34645001e-03, 1.89692047e-02, 5.86340511e-05]
+Run 14 best objective: -0.720145
+
+--- CMA-ES Run 15/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=417748, Fri Jun 12 18:58:24 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 -3.974846636421844e-01 1.0e+00 5.91e+01  5e-01  6e+01 0:00.1
+    2     16 -4.657717433423230e-01 1.2e+00 6.34e+01  5e-01  6e+01 0:00.2
+    3     24 -4.861275098072965e-01 1.5e+00 7.33e+01  6e-01  8e+01 0:00.4
+   28    224 -7.180681153490537e-01 3.6e+00 3.65e+01  2e-01  2e+01 0:03.4
+   61    488 -7.201415004870179e-01 4.9e+00 1.21e+00  8e-04  3e-01 0:07.5
+   90    720 -7.201447727505959e-01 3.0e+01 3.66e-01  1e-04  8e-02 0:11.0
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.201448e-01 -7.201448e-01 after 720/719 evaluations
+incumbent solution: [438.14586787, -4.13802193, 58.0720462, 1.2041561, ]
+std deviations: [0.07990051, 0.00224359, 0.02637598, 0.00013387]
+Run 15 best objective: -0.720145
+
+--- CMA-ES Run 16/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=448392, Fri Jun 12 18:58:37 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 -3.742464419128623e-01 1.0e+00 7.19e+01  6e-01  8e+01 0:00.1
+    2     16 -6.762764084366569e-01 1.6e+00 8.18e+01  6e-01  1e+02 0:00.2
+    3     24 -7.074486629534917e-01 2.2e+00 9.70e+01  6e-01  1e+02 0:00.4
+   28    224 -7.145432970627262e-01 6.9e+00 9.42e+00  2e-02  7e+00 0:03.4
+   61    488 -7.146523967314614e-01 2.5e+01 4.72e-01  4e-04  2e-01 0:07.5
+   73    584 -7.146524330070471e-01 2.1e+01 1.44e-01  7e-05  3e-02 0:09.0
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.146524e-01 -7.146524e-01 after 584/580 evaluations
+incumbent solution: [445.89331647, -3.61843815, 49.71405299, 2.26500421]
+std deviations: [2.97294277e-02, 7.06102446e-04, 7.56355037e-03, 7.45297436e-05]
+Run 16 best objective: -0.714652
+
+--- CMA-ES Run 17/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=382957, Fri Jun 12 18:58:48 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 -5.683594411250060e-01 1.0e+00 8.18e+01  6e-01  8e+01 0:00.1
+    2     16 -5.054794217307503e-01 1.6e+00 9.81e+01  6e-01  9e+01 0:00.2
+    3     24 -5.841534871041042e-01 1.7e+00 9.07e+01  5e-01  8e+01 0:00.4
+   28    224 -7.122459231977876e-01 5.5e+00 2.97e+01  1e-01  2e+01 0:03.5
+   61    488 -7.146516339167452e-01 2.4e+01 1.83e+00  2e-03  7e-01 0:07.5
+   83    664 -7.146524330306104e-01 2.6e+01 1.33e-01  5e-05  2e-02 0:10.2
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.146524e-01 -7.146524e-01 after 664/652 evaluations
+incumbent solution: [445.89201105, -3.61844793, 49.71145311, 2.26496402]
+std deviations: [2.04031773e-02, 5.09071297e-04, 6.34911672e-03, 5.36291417e-05]
+Run 17 best objective: -0.714652
+
+--- CMA-ES Run 18/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=332227, Fri Jun 12 18:59:00 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 -5.912899016636588e-01 1.0e+00 6.59e+01  5e-01  7e+01 0:00.1
+    2     16 -6.001452198048449e-01 1.2e+00 6.32e+01  5e-01  6e+01 0:00.2
+    3     24 -6.712388241958169e-01 1.3e+00 6.48e+01  5e-01  7e+01 0:00.4
+   28    224 -7.195352194298543e-01 6.3e+00 1.29e+01  6e-02  1e+01 0:03.4
+   61    488 -7.201445275512766e-01 1.9e+01 4.88e-01  3e-04  2e-01 0:07.4
+   80    640 -7.201447760102644e-01 6.5e+01 6.12e-02  3e-05  2e-02 0:09.8
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.201448e-01 -7.201448e-01 after 640/634 evaluations
+incumbent solution: [438.23724904, -4.13539415, 58.03702625, 1.20409881]
+std deviations: [1.77038949e-02, 4.78230098e-04, 4.71517055e-03, 3.29700936e-05]
+Run 18 best objective: -0.720145
+
+--- CMA-ES Run 19/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=356786, Fri Jun 12 18:59:11 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 2.254222809834582e-01 1.0e+00 7.04e+01  6e-01  8e+01 0:00.1
+    2     16 -4.478666116066541e-01 1.4e+00 7.75e+01  6e-01  9e+01 0:00.2
+    3     24 -6.936291291985559e-01 1.9e+00 8.15e+01  6e-01  9e+01 0:00.4
+   28    224 -7.134218447890051e-01 2.9e+00 4.25e+01  1e-01  2e+01 0:03.4
+   61    488 -7.198828392848416e-01 6.2e+00 6.09e+00  5e-03  1e+00 0:07.4
+  100    800 -7.201440483511654e-01 1.9e+01 2.96e+00  6e-04  4e-01 0:12.2
+  122    976 -7.201447694729968e-01 4.4e+01 5.35e-01  6e-05  4e-02 0:14.9
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.201448e-01 -7.201448e-01 after 976/931 evaluations
+incumbent solution: [438.16318538, -4.13746416, 58.05413994, 1.20421365]
+std deviations: [3.90179993e-02, 1.16082776e-03, 1.59291755e-02, 5.71223920e-05]
+Run 19 best objective: -0.720145
+
+--- CMA-ES Run 20/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=265086, Fri Jun 12 18:59:29 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 -6.174283900868582e-01 1.0e+00 6.40e+01  5e-01  6e+01 0:00.1
+    2     16 -6.763260160235784e-01 1.4e+00 6.90e+01  6e-01  7e+01 0:00.2
+    3     24 -6.636307523954762e-01 1.3e+00 7.02e+01  6e-01  7e+01 0:00.4
+   28    224 -7.198894140227942e-01 6.7e+00 2.51e+01  7e-02  2e+01 0:03.4
+   61    488 -7.201442915043856e-01 1.3e+01 8.63e-01  4e-04  2e-01 0:07.5
+   79    632 -7.201447563941845e-01 4.7e+01 1.80e-01  7e-05  5e-02 0:09.6
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.201448e-01 -7.201448e-01 after 632/581 evaluations
+incumbent solution: [438.21297306, -4.13608656, 58.06048382, 1.2040068, ]
+std deviations: [4.58638978e-02, 1.38514657e-03, 1.91244546e-02, 6.90230529e-05]
+Run 20 best objective: -0.720145
+
+--- CMA-ES Run 21/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=286623, Fri Jun 12 18:59:40 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 -2.212481079707256e-01 1.0e+00 6.44e+01  5e-01  7e+01 0:00.1
+    2     16 -5.425509775978116e-01 1.3e+00 5.82e+01  4e-01  6e+01 0:00.2
+    3     24 -5.036350091699445e-01 1.7e+00 5.42e+01  4e-01  6e+01 0:00.4
+   28    224 -6.357764300068931e-01 1.7e+01 4.60e+01  2e-01  7e+01 0:03.5
+   61    488 -7.041589727757493e-01 2.0e+01 1.25e+01  3e-02  1e+01 0:07.5
+  100    800 -7.146232703204025e-01 1.9e+01 2.49e+01  1e-02  5e+00 0:12.3
+  135   1080 -7.146524315369875e-01 2.2e+01 6.85e-01  8e-05  4e-02 0:16.6
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.146524e-01 -7.146524e-01 after 1080/1050 evaluations
+incumbent solution: [445.90744825, -3.61809035, 49.71211304, 2.26504398]
+std deviations: [3.56549480e-02, 9.08139568e-04, 9.68373023e-03, 8.37711567e-05]
+Run 21 best objective: -0.714652
+
+--- CMA-ES Run 22/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=368064, Fri Jun 12 18:59:59 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 -1.095692733349388e-01 1.0e+00 6.53e+01  6e-01  6e+01 0:00.1
+    2     16 -3.634977223522207e-01 1.1e+00 6.13e+01  5e-01  6e+01 0:00.2
+    3     24 -4.669178538681368e-01 1.4e+00 7.55e+01  6e-01  8e+01 0:00.4
+   28    224 -7.103413002744922e-01 6.3e+00 4.28e+01  2e-01  2e+01 0:03.4
+   61    488 -7.201155460494574e-01 1.1e+01 7.26e+00  9e-03  3e+00 0:07.4
+  100    800 -7.201447700366940e-01 4.9e+01 2.36e-01  9e-05  5e-02 0:12.2
+  102    816 -7.201447718566645e-01 6.3e+01 2.06e-01  7e-05  4e-02 0:12.4
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.201448e-01 -7.201448e-01 after 816/791 evaluations
+incumbent solution: [438.16480485, -4.13738476, 58.05637399, 1.20419413]
+std deviations: [4.43552241e-02, 1.20927827e-03, 1.16767776e-02, 7.47768945e-05]
+Run 22 best objective: -0.720145
+  -> New best found in run 22
+
+--- CMA-ES Run 23/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=397823, Fri Jun 12 19:00:13 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 -3.983669558454880e-01 1.0e+00 8.49e+01  6e-01  9e+01 0:00.1
+    2     16 -5.916878376012675e-01 1.4e+00 9.48e+01  6e-01  9e+01 0:00.2
+    3     24 -5.116299556569269e-01 1.6e+00 1.17e+02  6e-01  1e+02 0:00.4
+   28    224 -7.077499368617390e-01 7.9e+00 7.66e+01  2e-01  3e+01 0:03.4
+   61    488 -7.146348560999485e-01 2.2e+01 1.22e+01  1e-02  2e+00 0:07.5
+   97    776 -7.146524241165016e-01 2.2e+01 5.93e-01  1e-04  5e-02 0:11.9
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.146524e-01 -7.146524e-01 after 776/738 evaluations
+incumbent solution: [445.87480621, -3.62055831, 49.76088733, 2.26453502]
+std deviations: [0.05441957, 0.00128764, 0.01239176, 0.00010966]
+Run 23 best objective: -0.714652
+
+--- CMA-ES Run 24/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=346499, Fri Jun 12 19:00:27 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 7.300224123757454e-01 1.0e+00 8.59e+01  6e-01  9e+01 0:00.1
+    2     16 5.080717117826427e-01 1.4e+00 8.92e+01  6e-01  9e+01 0:00.2
+    3     24 1.654711534583269e-01 1.4e+00 1.01e+02  6e-01  1e+02 0:00.4
+   28    224 -7.094673039867861e-01 5.6e+00 2.39e+01  9e-02  1e+01 0:03.5
+   61    488 -7.146466769255509e-01 2.1e+01 7.06e+00  7e-03  3e+00 0:07.5
+   96    768 -7.146524332241080e-01 2.3e+01 1.87e-01  4e-05  2e-02 0:11.8
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.146524e-01 -7.146524e-01 after 768/760 evaluations
+incumbent solution: [445.91140828, -3.61796418, 49.70732582, 2.26501461]
+std deviations: [2.02807753e-02, 4.75811176e-04, 5.10065788e-03, 4.37966752e-05]
+Run 24 best objective: -0.714652
+
+--- CMA-ES Run 25/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=278193, Fri Jun 12 19:00:41 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 -5.706136957834131e-01 1.0e+00 7.42e+01  6e-01  9e+01 0:00.1
+    2     16 -5.670696012569526e-01 1.5e+00 9.02e+01  6e-01  1e+02 0:00.2
+    3     24 -6.396685502852206e-01 1.8e+00 9.69e+01  6e-01  1e+02 0:00.4
+   28    224 -7.172340000058217e-01 9.0e+00 2.38e+01  1e-01  1e+01 0:03.4
+   61    488 -7.201249647132385e-01 1.8e+01 9.64e+00  1e-02  5e+00 0:07.5
+  100    800 -7.201447671323151e-01 3.1e+01 3.45e-01  9e-05  6e-02 0:12.3
+  104    832 -7.201447630548092e-01 5.4e+01 2.86e-01  7e-05  5e-02 0:12.7
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.201448e-01 -7.201448e-01 after 832/770 evaluations
+incumbent solution: [438.23013447, -4.1353082, 58.03067847, 1.20412766]
+std deviations: [4.66699901e-02, 1.31961496e-03, 1.61761533e-02, 7.11258761e-05]
+Run 25 best objective: -0.720145
+
+--- CMA-ES Run 26/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=296488, Fri Jun 12 19:00:56 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 3.029752886418692e+00 1.0e+00 7.03e+01  6e-01  7e+01 0:00.1
+    2     16 3.332100713502683e+00 1.3e+00 7.38e+01  6e-01  7e+01 0:00.2
+    3     24 1.339935122063095e+00 1.5e+00 8.74e+01  6e-01  9e+01 0:00.4
+   28    224 -6.955725278098099e-01 6.4e+00 1.87e+02  2e-01  6e+01 0:03.5
+   61    488 -7.146362738051555e-01 1.9e+01 2.59e+01  1e-02  5e+00 0:07.5
+   95    760 -7.146524286584718e-01 2.6e+01 8.43e-01  1e-04  4e-02 0:11.7
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.146524e-01 -7.146524e-01 after 760/727 evaluations
+incumbent solution: [445.92219178, -3.61769826, 49.7001222, 2.26506168]
+std deviations: [0.03958382, 0.00098696, 0.01051992, 0.00013045]
+Run 26 best objective: -0.714652
+
+--- CMA-ES Run 27/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=372303, Fri Jun 12 19:01:09 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 -6.258158635552454e-01 1.0e+00 6.66e+01  6e-01  6e+01 0:00.1
+    2     16 -7.157014802168816e-01 1.3e+00 6.68e+01  6e-01  7e+01 0:00.2
+    3     24 -6.670476327664023e-01 1.4e+00 6.43e+01  6e-01  7e+01 0:00.4
+   28    224 -7.197446963326501e-01 6.2e+00 8.10e+00  3e-02  7e+00 0:03.4
+   61    488 -7.201446788130975e-01 1.9e+01 4.62e-01  3e-04  2e-01 0:07.4
+   80    640 -7.201447691733049e-01 5.9e+01 1.12e-01  5e-05  4e-02 0:09.8
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.201448e-01 -7.201448e-01 after 640/637 evaluations
+incumbent solution: [438.22527569, -4.13656663, 58.06428298, 1.20403441]
+std deviations: [3.66913114e-02, 9.49217288e-04, 1.10922332e-02, 4.68314324e-05]
+Run 27 best objective: -0.720145
+
+--- CMA-ES Run 28/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=437413, Fri Jun 12 19:01:20 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 -5.465775586864537e-01 1.0e+00 6.49e+01  5e-01  7e+01 0:00.1
+    2     16 -4.031559683593596e-01 1.2e+00 5.31e+01  4e-01  5e+01 0:00.2
+    3     24 -5.669900025746473e-01 1.3e+00 5.30e+01  4e-01  5e+01 0:00.4
+   28    224 -7.194664074023518e-01 4.7e+00 6.57e+00  3e-02  4e+00 0:03.4
+   61    488 -7.201303810086923e-01 1.7e+01 5.81e+00  4e-03  3e+00 0:07.4
+  100    800 -7.201447705416747e-01 3.4e+01 2.47e-01  6e-05  4e-02 0:12.2
+  101    808 -7.201447664391916e-01 3.7e+01 2.17e-01  5e-05  3e-02 0:12.3
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.201448e-01 -7.201448e-01 after 808/729 evaluations
+incumbent solution: [438.23695998, -4.13518796, 58.02573736, 1.2041553, ]
+std deviations: [2.98991033e-02, 8.63210463e-04, 9.82241804e-03, 4.96950039e-05]
+Run 28 best objective: -0.720145
+
+--- CMA-ES Run 29/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=288926, Fri Jun 12 19:01:35 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 -5.256507267858095e-01 1.0e+00 7.52e+01  6e-01  8e+01 0:00.1
+    2     16 -2.147641293943639e-01 1.4e+00 6.87e+01  5e-01  8e+01 0:00.2
+    3     24 -5.064412589521163e-01 1.6e+00 6.99e+01  6e-01  8e+01 0:00.4
+   28    224 -7.080813401901793e-01 1.1e+01 3.95e+01  2e-01  3e+01 0:03.4
+   61    488 -7.146507694929179e-01 1.6e+01 8.67e+00  8e-03  4e+00 0:07.5
+   96    768 -7.146524333397574e-01 1.4e+01 1.23e-01  3e-05  1e-02 0:11.8
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.146524e-01 -7.146524e-01 after 768/723 evaluations
+incumbent solution: [445.91942247, -3.61781201, 49.70620295, 2.26499351]
+std deviations: [1.01475981e-02, 2.62435853e-04, 3.56095858e-03, 2.79347618e-05]
+Run 29 best objective: -0.714652
+
+--- CMA-ES Run 30/30 ---
+(4_w,8)-aCMA-ES (mu_w=2.6,w_1=52%) in dimension 4 (seed=314585, Fri Jun 12 19:01:48 2026)
+Iterat #Fevals   function value  axis ratio  sigma  min&max std  t[m:s]
+    1      8 -6.438376395827370e-01 1.0e+00 6.74e+01  6e-01  7e+01 0:00.1
+    2     16 -5.889801264972447e-01 1.4e+00 7.36e+01  6e-01  8e+01 0:00.2
+    3     24 -6.399719734577971e-01 1.9e+00 6.59e+01  5e-01  7e+01 0:00.4
+   28    224 -7.167474605905367e-01 6.0e+00 2.35e+01  2e-01  1e+01 0:03.5
+   61    488 -7.200964001051575e-01 1.2e+01 9.02e+00  1e-02  4e+00 0:07.5
+  100    800 -7.201447710450262e-01 3.7e+01 1.32e-01  3e-05  2e-02 0:12.3
+  101    808 -7.201447720430265e-01 3.9e+01 1.19e-01  3e-05  2e-02 0:12.4
+termination on {'tolfun': 1e-06}
+final/bestever f-value = -7.201448e-01 -7.201448e-01 after 808/792 evaluations
+incumbent solution: [438.19525738, -4.1372017, 58.06630595, 1.20409809]
+std deviations: [1.93507899e-02, 5.07726184e-04, 5.83359989e-03, 3.02036615e-05]
+Run 30 best objective: -0.720145
+
+optimal calibrated parameters:
+[438.18595812  -4.13684726  58.05496549   1.20413976]
+
+Calibration split_trotter: 0.7201447779433738
+Validation split_trotter:  0.5814541569048232
+
+Calibration NSE_Bias: 0.8762557615079998
+Validation NSE_Bias:  0.8014128386300652
+
+Calibration PBias: -4.303764164054448
+Validation PBias:  11.293587577559308
